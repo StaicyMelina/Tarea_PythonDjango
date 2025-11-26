@@ -1,0 +1,14 @@
+<!-- EJERCICIOS DE LA LECCION 6 -->
+    <!-- Primer ejercicio  -->
+<center>
+    <h2>INICIAR SESIÓN</H2>
+
+<form method = "post">
+    {{ form.as_p }}
+    {% csrf_token %}
+    <button type = "submit"> LOGIN </button>
+</form>
+
+<hr/>
+<a href = "/register"> Registrar Usuario </a>
+</center>

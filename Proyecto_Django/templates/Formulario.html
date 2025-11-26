@@ -1,0 +1,20 @@
+<!-- EJERCICIOS DE LA LECCION 3 -->
+    <!-- Primer ejercicio 
+        <form  method="POST">
+            {% csrf_token %}
+            Dato:<input text="text" name="name">
+            <br>
+            <button type="submit"> Enviar </button>
+        </form>
+            <h3>Información:</h3>
+            <h3> {{data}}</h3>
+    -->
+    <!-- Segundo ejercicio -->
+<form  method="POST">
+    {% csrf_token %}
+    Enviar Mensaje:<input text="text" name="name">
+    <br>
+    <button type="submit"> Enviar </button>
+</form>
+    <h3>ChatBot:</h3>
+    <h3> {{data}}</h3>
